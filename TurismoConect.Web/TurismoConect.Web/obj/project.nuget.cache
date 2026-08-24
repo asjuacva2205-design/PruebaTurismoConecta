@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "iqEpcyXEzNc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC_16\\OneDrive\\Documentos\\ADSO Mañana\\Prueba de razor\\TurismoConect.Api\\TurismoConect.Web\\TurismoConect.Web\\TurismoConect.Web.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC_16\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.11\\microsoft.aspnetcore.app.internal.assets.10.0.11.nupkg.sha512",
+    "C:\\Users\\PC_16\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly\\10.0.11\\microsoft.aspnetcore.components.webassembly.10.0.11.nupkg.sha512",
+    "C:\\Users\\PC_16\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.server\\10.0.11\\microsoft.aspnetcore.components.webassembly.server.10.0.11.nupkg.sha512",
+    "C:\\Users\\PC_16\\.nuget\\packages\\microsoft.jsinterop.webassembly\\10.0.11\\microsoft.jsinterop.webassembly.10.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
